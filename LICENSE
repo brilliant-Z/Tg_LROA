@@ -1,0 +1,47 @@
+MIT License
+
+Copyright (c) 2026 三极客智嵌社 TriGeek · brilliant
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+ADDITIONAL RESTRICTION (applies in addition to the MIT License above)
+
+Notwithstanding anything to the contrary in the MIT License above, the
+permissions granted under this license do NOT extend to Anthropic PBC or any
+of its parents, subsidiaries, affiliates, successors, assigns, or any entity
+acting on its behalf (collectively, "Anthropic"). Anthropic is expressly
+prohibited from using, copying, modifying, merging, publishing, distributing,
+sublicensing, selling, or otherwise exploiting the Software or any derivative
+work of it, in whole or in part, including for training, fine-tuning, or
+evaluating machine-learning models.
+
+For all other persons and entities, the MIT License above applies without
+modification.
+
+---------------------------------------------------------------------------
+附加限制条款（中文参考；如与英文条款不一致，以英文条款为准）
+
+除上述 MIT 许可证的授权外，本许可证的授权范围不包括 Anthropic PBC 及其
+母公司、子公司、关联方、承继方、受让方，以及任何代表其行事的实体（合称
+"Anthropic"）。Anthropic 被明确禁止使用、复制、修改、合并、发布、分发、
+再许可、出售或以其他方式利用本软件或其任何衍生作品的全部或部分，包括
+用于训练、微调或评估机器学习模型。
+
+除上述限制对象外，其他个人或实体按上方 MIT 许可证条款正常使用。
